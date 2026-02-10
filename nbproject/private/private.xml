@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/hp/Documents/proyectos%20java/CoffeeShop/src/Model/entity/Sale.java</file>
+            <file>file:/C:/Users/hp/Documents/proyectos%20java/CoffeeShop/src/Model/entity/CoffeePOO.java</file>
+            <file>file:/C:/Users/hp/Documents/proyectos%20java/CoffeeShop/src/Model/entity/Customer.java</file>
+            <file>file:/C:/Users/hp/Documents/proyectos%20java/CoffeeShop/src/Model/entity/Person.java</file>
+            <file>file:/C:/Users/hp/Documents/proyectos%20java/CoffeeShop/src/Model/entity/Invoice.java</file>
+            <file>file:/C:/Users/hp/Documents/proyectos%20java/CoffeeShop/src/Model/entity/Product.java</file>
+            <file>file:/C:/Users/hp/Documents/proyectos%20java/CoffeeShop/src/Model/entity/Student.java</file>
+            <file>file:/C:/Users/hp/Documents/proyectos%20java/CoffeeShop/src/Model/entity/Table.java</file>
+            <file>file:/C:/Users/hp/Documents/proyectos%20java/CoffeeShop/src/Model/entity/Teacher.java</file>
+            <file>file:/C:/Users/hp/Documents/proyectos%20java/CoffeeShop/src/Model/entity/ToTakeAway.java</file>
+            <file>file:/C:/Users/hp/Documents/proyectos%20java/CoffeeShop/src/Exceptions/InvalidIdException.java</file>
+            <file>file:/C:/Users/hp/Documents/proyectos%20java/CoffeeShop/src/Exceptions/InvalidNameException.java</file>
+            <file>file:/C:/Users/hp/Documents/proyectos%20java/CoffeeShop/src/Exceptions/InvalidPhoneNumberException.java</file>
+            <file>file:/C:/Users/hp/Documents/proyectos%20java/CoffeeShop/src/Model/Service/PersonService.java</file>
+            <file>file:/C:/Users/hp/Documents/proyectos%20java/CoffeeShop/src/Model/Service/CustomerService.java</file>
+            <file>file:/C:/Users/hp/Documents/proyectos%20java/CoffeeShop/src/Model/Service/InvoiceService.java</file>
+        </group>
+    </open-files>
+</project-private>
